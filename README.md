@@ -1,54 +1,56 @@
+# HR Services Landing Page
 
-# 💼 HR Consultancy Landing Page
+A responsive landing page for an HR or recruitment services offering. The component structure separates the main navigation, hero, about, services, testimonials, contact and footer areas.
 
-Welcome to the **HR Consultancy Landing Page** – a modern, responsive, and professional web solution tailored for service providers and tech consulting firms. This landing page is designed to leave a strong first impression with clean UI, smooth interactions, and optimized performance.
+## Features / application areas
 
-🔗 **Live Site:** https://hrconsultancys.netlify.app/
+Hero and service presentation; about section; testimonials; contact section; reusable navigation and footer; responsive component-based layout.
 
----
+## Technology stack
 
-## 🚀 Features
+React, TypeScript, Vite, Tailwind CSS, Radix UI.
 
-* 🧠 Clean and professional layout for IT services
-* 📱 Fully responsive design for all devices
-* 🎯 Call-to-action sections for lead generation
-* 💬 Contact section for easy customer reach-out
-* ⚡ Fast loading and smooth scrolling experience
+## Getting started
 
----
+### Prerequisites
 
-## 🛠️ Technologies Used
+- Node.js 20 or later
+- npm
+- Git
 
-* 🧩 **HTML5** – Markup structure
-* 🎨 **CSS3** – Styling and layout
-* 🧪 **JavaScript (ES6)** – Interactive elements
-* ⚛️ **React.js** – Component-based architecture (if React was used)
-* 🌐 **Netlify** – For live deployment and hosting
+### Installation
 
-> *Built with clean, semantic code and a focus on user experience.*
-
----
-
-## 📂 Folder Structure (Optional)
-
-```
-it-consultancy-landing/
-│
-├── public/                # Static files
-├── src/                   # Source code (if using React)
-│   ├── components/        # Reusable UI components
-│   ├── App.js             # Main app file
-│   └── index.js           # Entry point
-├── index.html             # Root HTML file (if plain HTML)
-├── style.css              # Main styles
-└── README.md              # This file
+```bash
+git clone https://github.com/Dev-raj3868/HR-Landing-Page.git
+cd HR-Landing-Page
+npm install
 ```
 
----
+### Development server
 
-## 📸 Preview
+```bash
+npm run dev
+```
 
-https://hrconsultancys.netlify.app/
+### Production build
 
----
+```bash
+npm run build
+```
 
+Available scripts and exact dependency versions are defined in [package.json](./package.json).
+
+## Environment and deployment
+
+- Configure required service URLs and public client keys using local environment variables and your deployment provider's secret settings.
+- Never commit .env files containing real credentials.
+- Payment, authentication and customer data workflows must be validated server-side before production use.
+- Replace demo content and placeholder contact information before launch.
+
+## License
+
+All rights are reserved. See [LICENSE](./LICENSE) for viewing and evaluation restrictions.
+
+## Author
+
+**Dev Raj** · [GitHub](https://github.com/Dev-raj3868)
